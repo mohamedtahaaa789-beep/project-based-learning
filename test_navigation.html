@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Quick Nav Test</title></head>
+<body>
+<script>
+// Open the presentation and navigate to slide 14
+window.location.href = 'http://localhost:8000';
+setTimeout(() => {
+    // Simulate clicking through to slide 14
+    for(let i = 0; i < 13; i++) {
+        setTimeout(() => {
+            const event = new KeyboardEvent('keydown', { key: 'ArrowRight' });
+            document.dispatchEvent(event);
+        }, i * 100);
+    }
+}, 1000);
+</script>
+</body>
+</html>

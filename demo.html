@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Demo - Quiz & Spy Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a2e;
+            color: white;
+        }
+        h1 { color: #00d4ff; }
+        .demo-section {
+            background: rgba(30, 30, 60, 0.8);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 2px solid #7b2ff7;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+        .screenshot {
+            max-width: 100%;
+            border: 2px solid #00d4ff;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 3D Space Vocabulary Presentation - Quick Demo</h1>
+    
+    <div class="demo-section">
+        <h2>✅ Features Successfully Implemented:</h2>
+        <ul>
+            <li>✨ 3D Space Background with animated stars using Three.js</li>
+            <li>📚 19 Interactive Slides with smooth transitions</li>
+            <li>🎯 Welcome slide with cosmic animations</li>
+            <li>🧩 Interactive riddle with reveal button</li>
+            <li>📖 Vocabulary menu with 10 clickable word buttons</li>
+            <li>📝 Detailed vocabulary slides (Arbitrary, Catalyst, Facilitate, etc.)</li>
+            <li>❓ Interactive quiz with correct/incorrect feedback</li>
+            <li>🕵️ "Who is the Spy?" game with 14 players</li>
+            <li>⏱️ 4-minute countdown timer</li>
+            <li>🗳️ Voting system with live vote tracking</li>
+            <li>🎭 Dramatic spy reveal with mission status</li>
+            <li>⌨️ Keyboard navigation (Arrow keys, Space, Escape)</li>
+            <li>📱 Responsive design for all devices</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>🎮 How to Use:</h2>
+        <ol>
+            <li><strong>Open the presentation:</strong> <a href="/" style="color: #00d4ff;">Click here to launch</a></li>
+            <li><strong>Navigate:</strong> Use arrow keys, space bar, or click buttons</li>
+            <li><strong>Jump to specific slides:</strong>
+                <ul>
+                    <li>Quiz: Open browser console and type: <code>goToSlide(14)</code></li>
+                    <li>Spy Game: Type: <code>goToSlide(15)</code></li>
+                </ul>
+            </li>
+            <li><strong>Play Spy Game:</strong> Each player clicks their box to reveal role</li>
+            <li><strong>Vote:</strong> Click on suspected players during voting phase</li>
+        </ol>
+    </div>
+
+    <div class="demo-section">
+        <h2>🎨 Design Highlights:</h2>
+        <ul>
+            <li>Orbitron & Space Grotesk fonts for sci-fi aesthetic</li>
+            <li>Gradient text effects with color shifting animations</li>
+            <li>Floating and pulsing animations</li>
+            <li>Eerie red theme for spy game sections</li>
+            <li>Glassmorphism effects with backdrop blur</li>
+            <li>3000 animated stars in the background</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>📋 Slide Navigation:</h2>
+        <button onclick="window.location.href='/'">Slide 1: Welcome</button>
+        <button onclick="openSlide(2)">Slide 2: Riddle</button>
+        <button onclick="openSlide(3)">Slide 3: Vocab Menu</button>
+        <button onclick="openSlide(14)">Slide 14: Quiz</button>
+        <button onclick="openSlide(15)">Slide 15: Spy Game</button>
+        <button onclick="openSlide(19)">Slide 19: Goodbye</button>
+    </div>
+
+    <div class="demo-section">
+        <h2>📁 Project Files:</h2>
+        <ul>
+            <li><strong>index.html</strong> - Main presentation structure (19 slides)</li>
+            <li><strong>styles.css</strong> - All styling, animations, and responsive design</li>
+            <li><strong>script.js</strong> - Interactive functionality, Three.js background, game logic</li>
+            <li><strong>README.md</strong> - Complete documentation and usage guide</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>🎯 Vocabulary Words Covered:</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+            <div>1. Arbitrary</div>
+            <div>2. Catalyst</div>
+            <div>3. Facilitate</div>
+            <div>4. Incorrigible</div>
+            <div>5. Militant</div>
+            <div>6. Paramount</div>
+            <div>7. Rebut</div>
+            <div>8. Reprimand</div>
+            <div>9. Servitude</div>
+            <div>10. Slapdash</div>
+        </div>
+    </div>
+
+    <div class="demo-section" style="text-align: center;">
+        <h2>🚀 Ready to Launch?</h2>
+        <button onclick="window.location.href='/'" style="font-size: 20px; padding: 20px 40px;">
+            Start Presentation
+        </button>
+    </div>
+
+    <script>
+        function openSlide(slideNum) {
+            window.open('/', '_blank');
+            alert(`After the presentation opens, press F12 to open console, then type: goToSlide(${slideNum})`);
+        }
+    </script>
+</body>
+</html>
